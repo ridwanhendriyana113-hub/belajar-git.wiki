@@ -1,5 +1,8 @@
 Welcome to the belajar-git wiki!
-belajar git dengan ssh wikipedia
+
+* 1. > 
+***
+Belajar git dengan ssh
 Penggunaan SSH dengan Git memungkinkan Anda berkomunikasi dengan repositori Git jarak jauh (seperti di [GitHub](https://github.com/) atau GitLab) dengan aman, tanpa harus memasukkan nama pengguna dan kata sandi setiap saat. Autentikasi dilakukan menggunakan sepasang kunci kriptografi: sebuah kunci privat (yang disimpan secara aman di komputer Anda) dan sebuah kunci publik (yang dibagikan ke server Git). 
 Berikut adalah langkah-langkah untuk mempelajari dan menggunakan Git dengan SSH:
 Tahap 1: Membuat pasangan kunci SSH 
@@ -37,3 +40,4 @@ Sumber daya belajar lainnya
 Dokumentasi Resmi Git: Buku "Pro Git" menyediakan panduan lengkap tentang Git, termasuk bagian tentang bekerja dengan remote repositories.
 Tutorial Online: Situs seperti Atlassian dan GitHub Docs menawarkan panduan langkah demi langkah yang detail.
 Video YouTube: Banyak tutorial video tersedia, seperti dari GitKraken, yang menjelaskan cara kerja SSH dan contoh penggunaannya.
+* > > 
